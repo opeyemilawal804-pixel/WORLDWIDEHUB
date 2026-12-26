@@ -463,7 +463,7 @@ async function renderPage(key) {
                         <small>BUSINESSES MAPPED</small>
                     </div>
                 </div>
-                <div id="worldMap" class="world-map-live"></div>
+                <form id="mapSearchForm" style="display:flex;gap:8px;padding:12px"><input id="mapSearchInput" type="search" placeholder="Search business or place..." style="flex:1;min-width:0;padding:10px;border-radius:8px"><button type="submit" style="padding:10px 18px;border-radius:8px;cursor:pointer">Search</button></form><div id="worldMap" class="world-map-live"></div>
                 <div class="global-map-footer">
                     <span id="globalMapStatus">Loading worldwide business network...</span>
                     <span>Map data © OpenStreetMap contributors</span>
