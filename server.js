@@ -16,6 +16,7 @@ const { DatabaseSync } = require("node:sqlite");
 const createAuth = require("./auth");
 
 const app = express();
+app.set("trust proxy", 1);
 const PORT = process.env.PORT || 3000;
 fs.mkdirSync(path.join(__dirname, "data"), { recursive: true });
 
