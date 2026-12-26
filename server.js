@@ -1,4 +1,4 @@
-﻿const express = require("express");
+const express = require("express");
 const path = require("path");
 const fs = require("fs");
 
@@ -17,6 +17,7 @@ const createAuth = require("./auth");
 
 const app = express();
 const PORT = process.env.PORT || 3000;
+fs.mkdirSync(path.join(__dirname, "data"), { recursive: true });
 
 const db = new DatabaseSync(
     path.join(__dirname, "data", "worldwidehub.db")
