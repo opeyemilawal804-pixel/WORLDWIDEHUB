@@ -1,0 +1,42 @@
+﻿===== DATABASE TABLES =====
+
+===== API ROUTES =====
+app.get("/api/status", (req, res) => {
+app.get("/api/analytics", (req, res) => {
+app.get("/api/:resource", (req, res) => {
+app.get("/api/:resource/:id", (req, res) => {
+app.post("/api/:resource", (req, res) => {
+app.put("/api/:resource/:id", (req, res) => {
+app.delete("/api/:resource/:id", (req, res) => {
+    app.post("/api/auth/register", checkOrigin, async (req, res) => {
+    app.post("/api/auth/login", checkOrigin, async (req, res) => {
+    app.post("/api/auth/forgot-password", checkOrigin, async (req, res) => {
+    app.post("/api/auth/reset-password", checkOrigin, async (req, res) => {
+    app.post("/api/auth/logout", checkOrigin, (req, res) => {
+    app.get("/api/auth/me", requireAuth, (req, res) => {
+
+===== FILES =====
+forgot-password.before-connection.html
+forgot-password.before-resend.html
+forgot-password.html
+index.before-ai-removal.html
+index.before-global-map.html
+index.before-login-backup.html
+index.html
+login.before-forgot-password.html
+login.before-password-generator.html
+login.html
+reset-password.html
+script.before-ai-removal.js
+script.before-global-map.js
+script.before-intelligence-update.js
+script.before-live-analytics.js
+script.js
+style.before-global-map.css
+style.before-live-analytics.css
+style.css
+
+===== SYNTAX CHECK =====
+Server syntax: 0
+Auth syntax: 0
+Frontend syntax: 0

@@ -1,0 +1,102 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080d18">
+<title>WORLDWIDEHUB | Global Business Network</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+<body>
+<div class="app-shell">
+<aside class="sidebar" id="sidebar">
+    <a class="brand" href="#" data-page="dashboard">
+        <div class="brand-icon">W</div>
+        <div><h2>WORLDWIDEHUB</h2><span>GLOBAL BUSINESS NETWORK</span></div>
+    </a>
+    <div class="nav-label">WORKSPACE</div>
+    <nav id="mainNav">
+        <a class="active" href="#" data-page="dashboard"><span>◈</span> Command Centre</a>
+        <a href="#" data-page="map"><span>◎</span> Global Map</a>
+        <a href="#" data-page="businesses"><span>▦</span> Businesses</a>
+        <a href="#" data-page="marketplace"><span>▣</span> Marketplace</a>
+        <a href="#" data-page="orders"><span>⇄</span> Orders</a>
+        <a href="#" data-page="customers"><span>♙</span> Customers</a>
+        <a href="#" data-page="suppliers"><span>◇</span> Suppliers</a>
+        <a href="#" data-page="finance"><span>＄</span> Finance</a>
+        <a href="#" data-page="analytics"><span>▥</span> Analytics</a>
+        <a href="#" data-page="notifications"><span>♧</span> Notifications</a>
+        <a href="#" data-page="settings"><span>⚙</span> Settings</a>
+    </nav>
+    <div class="sidebar-bottom">
+        <div class="system-status"><i class="online-dot"></i><span>System online</span></div>
+        <div class="profile">
+            <div class="avatar">MO</div>
+            <div><strong>Master Ope</strong><small>Platform Owner</small></div>
+        </div>
+    </div>
+</aside>
+
+<main class="main">
+<header class="topbar">
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+    <div class="breadcrumb">WORLDWIDEHUB <span>/</span> <strong id="breadcrumb">COMMAND CENTRE</strong></div>
+    <div class="top-actions">
+        <span class="live"><i></i> SYSTEM ONLINE</span>
+        <div id="clock">--:--:--</div>
+        <button class="icon-button" data-page="notifications" aria-label="Notifications">♧</button>
+    </div>
+</header>
+
+<div class="page-container">
+<section class="page-heading">
+    <div><div class="eyebrow" id="pageEyebrow">GLOBAL OPERATIONS / OVERVIEW</div>
+    <h1 id="pageTitle">Command Centre</h1>
+    <p id="pageDescription">Monitor your worldwide business network from one place.</p></div>
+    <div id="pageActions"></div>
+</section>
+
+<div id="pageContent">
+<section class="welcome">
+    <div><span class="eyebrow">YOUR GLOBAL BUSINESS NETWORK</span>
+    <h2>Welcome back, Master Ope.</h2>
+    <p>One platform. Every business opportunity.</p></div>
+    <div class="welcome-mark">WORLDWIDE<span>HUB</span></div>
+</section>
+
+<section class="stats">
+    <article class="stat-card"><div class="stat-top"><span>REGISTERED BUSINESSES</span><b>▦</b></div><strong>—</strong><small>Awaiting live data connection</small></article>
+    <article class="stat-card"><div class="stat-top"><span>MARKETPLACE PRODUCTS</span><b>▣</b></div><strong>—</strong><small>Awaiting live data connection</small></article>
+    <article class="stat-card"><div class="stat-top"><span>TOTAL ORDERS</span><b>⇄</b></div><strong>—</strong><small>Awaiting live data connection</small></article>
+    <article class="stat-card"><div class="stat-top"><span>PLATFORM REVENUE</span><b>＄</b></div><strong>—</strong><small>Awaiting payment integration</small></article>
+</section>
+
+<section class="dashboard-grid">
+    <article class="panel map-panel">
+        <div class="panel-heading"><div><span class="eyebrow">GLOBAL NETWORK</span><h3>Worldwide Overview</h3></div><span class="chart-tag">MAP PREVIEW</span></div>
+        <div class="world-map">
+            <div class="map-placeholder"><span>◎</span><h3>Global business map</h3><p>Business locations will appear here when connected.</p></div>
+        </div>
+        <div class="map-footer">GLOBAL NETWORK <span>LOCATION DATA NOT CONNECTED</span></div>
+    </article>
+    <article class="panel activity-panel">
+        <div class="panel-heading"><div><span class="eyebrow">NETWORK FEED</span><h3>Recent Activity</h3></div></div>
+        <div class="empty-state"><span>◷</span><p>No activity yet.</p><small>Real business activity will appear here.</small></div>
+    </article>
+    <article class="panel chart-panel">
+        <div class="panel-heading"><div><span class="eyebrow">FINANCIAL OVERVIEW</span><h3>Revenue Performance</h3></div></div>
+        <div class="empty-state"><span>▥</span><p>Analytics awaiting data</p><small>Revenue charts will appear after transactions are connected.</small></div>
+    </article>
+</section>
+</div>
+<footer>WORLDWIDEHUB GLOBAL BUSINESS NETWORK <span>PLATFORM PREVIEW</span></footer>
+</div>
+</main>
+</div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
+
+

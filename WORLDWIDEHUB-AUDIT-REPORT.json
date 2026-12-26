@@ -1,0 +1,333 @@
+{
+  "date": "2026-12-26T12:15:36.881Z",
+  "passed": 59,
+  "flagged": 6,
+  "total": 65,
+  "results": [
+    {
+      "name": "File: server.js",
+      "passed": true,
+      "detail": "present"
+    },
+    {
+      "name": "File: auth.js",
+      "passed": true,
+      "detail": "present"
+    },
+    {
+      "name": "File: database.js",
+      "passed": true,
+      "detail": "present"
+    },
+    {
+      "name": "File: package.json",
+      "passed": true,
+      "detail": "present"
+    },
+    {
+      "name": "File: package-lock.json",
+      "passed": true,
+      "detail": "present"
+    },
+    {
+      "name": "File: .gitignore",
+      "passed": true,
+      "detail": "present"
+    },
+    {
+      "name": "File: .env",
+      "passed": true,
+      "detail": "present"
+    },
+    {
+      "name": "File: data/worldwidehub.db",
+      "passed": true,
+      "detail": "present"
+    },
+    {
+      "name": "File: public/index.html",
+      "passed": true,
+      "detail": "present"
+    },
+    {
+      "name": "File: public/login.html",
+      "passed": true,
+      "detail": "present"
+    },
+    {
+      "name": "File: public/forgot-password.html",
+      "passed": true,
+      "detail": "present"
+    },
+    {
+      "name": "File: public/reset-password.html",
+      "passed": true,
+      "detail": "present"
+    },
+    {
+      "name": "File: public/style.css",
+      "passed": true,
+      "detail": "present"
+    },
+    {
+      "name": "File: public/script.js",
+      "passed": true,
+      "detail": "present"
+    },
+    {
+      "name": "Syntax: auth.before-password-recovery.js",
+      "passed": true,
+      "detail": "valid"
+    },
+    {
+      "name": "Syntax: auth.before-resend-recovery.js",
+      "passed": true,
+      "detail": "valid"
+    },
+    {
+      "name": "Syntax: auth.before-secure-integration.js",
+      "passed": true,
+      "detail": "valid"
+    },
+    {
+      "name": "Syntax: auth.js",
+      "passed": true,
+      "detail": "valid"
+    },
+    {
+      "name": "Syntax: backup\\script.js",
+      "passed": true,
+      "detail": "valid"
+    },
+    {
+      "name": "Syntax: database.before-auth-backup.js",
+      "passed": true,
+      "detail": "valid"
+    },
+    {
+      "name": "Syntax: database.js",
+      "passed": true,
+      "detail": "valid"
+    },
+    {
+      "name": "Syntax: public\\script.before-ai-removal.js",
+      "passed": true,
+      "detail": "valid"
+    },
+    {
+      "name": "Syntax: public\\script.before-global-map.js",
+      "passed": true,
+      "detail": "valid"
+    },
+    {
+      "name": "Syntax: public\\script.before-intelligence-update.js",
+      "passed": true,
+      "detail": "valid"
+    },
+    {
+      "name": "Syntax: public\\script.before-live-analytics.js",
+      "passed": true,
+      "detail": "valid"
+    },
+    {
+      "name": "Syntax: public\\script.js",
+      "passed": true,
+      "detail": "valid"
+    },
+    {
+      "name": "Syntax: server.backup.js",
+      "passed": true,
+      "detail": "valid"
+    },
+    {
+      "name": "Syntax: server.before-ai-backup.js",
+      "passed": true,
+      "detail": "valid"
+    },
+    {
+      "name": "Syntax: server.before-ai-removal.js",
+      "passed": true,
+      "detail": "valid"
+    },
+    {
+      "name": "Syntax: server.before-analytics-backup.js",
+      "passed": true,
+      "detail": "valid"
+    },
+    {
+      "name": "Syntax: server.before-auth-backup.js",
+      "passed": true,
+      "detail": "valid"
+    },
+    {
+      "name": "Syntax: server.before-auth-connection.js",
+      "passed": true,
+      "detail": "valid"
+    },
+    {
+      "name": "Syntax: server.before-gemini-backup.js",
+      "passed": true,
+      "detail": "valid"
+    },
+    {
+      "name": "Syntax: server.before-json-fix.js",
+      "passed": true,
+      "detail": "valid"
+    },
+    {
+      "name": "Syntax: server.before-secure-auth.js",
+      "passed": true,
+      "detail": "valid"
+    },
+    {
+      "name": "Syntax: server.database-backup.js",
+      "passed": true,
+      "detail": "valid"
+    },
+    {
+      "name": "Syntax: server.js",
+      "passed": true,
+      "detail": "valid"
+    },
+    {
+      "name": "package.json valid",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Start script",
+      "passed": true,
+      "detail": "node server.js"
+    },
+    {
+      "name": "Dependencies installed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Test script is meaningful",
+      "passed": false,
+      "detail": "echo \"Error: no test specified\" && exit 1"
+    },
+    {
+      "name": "SQLite integrity",
+      "passed": true,
+      "detail": "[{\"integrity_check\":\"ok\"}]"
+    },
+    {
+      "name": "Database tables found",
+      "passed": true,
+      "detail": "9 tables"
+    },
+    {
+      "name": "Business account ownership column",
+      "passed": false,
+      "detail": "id, name, category, email, phone, location, status, created_at"
+    },
+    {
+      "name": "Password hashing (scrypt)",
+      "passed": true,
+      "detail": "code found"
+    },
+    {
+      "name": "Timing-safe password comparison",
+      "passed": true,
+      "detail": "code found"
+    },
+    {
+      "name": "HttpOnly session cookie",
+      "passed": false,
+      "detail": "not found"
+    },
+    {
+      "name": "SameSite cookie protection",
+      "passed": true,
+      "detail": "code found"
+    },
+    {
+      "name": "Secure production cookie",
+      "passed": false,
+      "detail": "not found"
+    },
+    {
+      "name": "Origin checking",
+      "passed": true,
+      "detail": "code found"
+    },
+    {
+      "name": "Login route",
+      "passed": true,
+      "detail": "code found"
+    },
+    {
+      "name": "Registration route",
+      "passed": true,
+      "detail": "code found"
+    },
+    {
+      "name": "Logout route",
+      "passed": true,
+      "detail": "code found"
+    },
+    {
+      "name": "Password recovery route",
+      "passed": true,
+      "detail": "code found"
+    },
+    {
+      "name": "Password reset route",
+      "passed": true,
+      "detail": "code found"
+    },
+    {
+      "name": "Session invalidation after reset",
+      "passed": true,
+      "detail": "code found"
+    },
+    {
+      "name": "Backend route definitions",
+      "passed": true,
+      "detail": "13 routes found"
+    },
+    {
+      "name": "Git repository exists",
+      "passed": false,
+      "detail": ""
+    },
+    {
+      "name": "GitHub readiness",
+      "passed": false,
+      "detail": "Initialize or locate repository first"
+    },
+    {
+      "name": ".env listed in .gitignore",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "node_modules ignored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "http://localhost:3000/",
+      "passed": true,
+      "detail": "HTTP 200; expected 200"
+    },
+    {
+      "name": "http://localhost:3000/api/status",
+      "passed": true,
+      "detail": "HTTP 200; expected 200"
+    },
+    {
+      "name": "http://localhost:3000/api/analytics",
+      "passed": true,
+      "detail": "HTTP 200; expected 200"
+    },
+    {
+      "name": "http://localhost:3000/api/auth/me",
+      "passed": true,
+      "detail": "HTTP 401; expected 401"
+    }
+  ]
+}

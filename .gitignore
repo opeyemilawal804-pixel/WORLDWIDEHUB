@@ -1,0 +1,14 @@
+node_modules/
+.env
+.DS_Store
+
+# Private configuration and user data
+.env*
+!.env.example
+data/*.db
+*.sqlite
+*.sqlite3
+*.db
+*.zip
+backups/
+node_modules/
