@@ -348,20 +348,8 @@ async function renderDashboard(requestId) {
         </section>
 
         <section class="dashboard-grid">
-            <article class="panel map-panel">
-                <div class="panel-heading">
-                    <div><span class="eyebrow">GLOBAL NETWORK</span><h3>Worldwide Overview</h3></div>
-                </div>
-                <div class="world-map">
-                    <div class="map-placeholder">
-                        <span>◎</span>
-                        <h3>Global business map</h3>
-                        <p>Location data will appear here after connection.</p>
-                    </div>
-                </div>
-            </article>
 
-            <article class="panel activity-panel">
+            <article class="panel activity-panel" style="grid-column:1/-1">
                 <div class="panel-heading">
                     <div><span class="eyebrow">NETWORK FEED</span><h3>Quick access</h3></div>
                 </div>
