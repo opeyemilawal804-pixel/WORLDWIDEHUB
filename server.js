@@ -12,7 +12,7 @@ if (fs.existsSync(envFile)) {
         }
     }
 }
-const { DatabaseSync } = require("node:sqlite");
+const openDatabase = require("./db");
 const createAuth = require("./auth");
 
 const app = express();
@@ -21,9 +21,7 @@ const PORT = process.env.PORT || 3000;
 fs.mkdirSync(path.join(__dirname, "data"), { recursive: true });
 
 require("./database");
-const db = new DatabaseSync(
-    path.join(__dirname, "data", "worldwidehub.db")
-);
+const db = openDatabase();
 
 app.use(express.json({ limit: "1mb" }));
 

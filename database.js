@@ -1,6 +1,6 @@
-﻿const fs = require("fs");
+const fs = require("fs");
 const path = require("path");
-const { DatabaseSync } = require("node:sqlite");
+const openDatabase = require("./db");
 
 const dataDirectory = path.join(__dirname, "data");
 
@@ -9,7 +9,7 @@ if (!fs.existsSync(dataDirectory)) {
 }
 
 const databasePath = path.join(dataDirectory, "worldwidehub.db");
-const db = new DatabaseSync(databasePath);
+const db = openDatabase();
 
 db.exec(`
     CREATE TABLE IF NOT EXISTS businesses (
