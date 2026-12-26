@@ -19,6 +19,7 @@ const app = express();
 const PORT = process.env.PORT || 3000;
 fs.mkdirSync(path.join(__dirname, "data"), { recursive: true });
 
+require("./database");
 const db = new DatabaseSync(
     path.join(__dirname, "data", "worldwidehub.db")
 );
@@ -38,6 +39,7 @@ function ensureColumn(table, column, definition) {
 }
 
 // Safely update existing databases without deleting records.
+for (const table of ["businesses", "products", "orders", "customers", "suppliers"]) ensureColumn(table, "user_id", "INTEGER");
 ensureColumn("products", "category", "TEXT");
 ensureColumn("products", "business", "TEXT");
 ensureColumn("customers", "location", "TEXT");
