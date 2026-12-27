@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600&display=swap');
+:root { --gold: #ffc247; --teal: #3fd0c0; --line: #24405f; }
+body { font-family: Figtree, system-ui, sans-serif !important; background: #0a1422 !important; color: #eef4fb; }
+h1, h2, h3 { font-family: 'Bricolage Grotesque', Figtree, sans-serif; line-height: 1.2; }
+a { color: #7cd8ff; }
+.eyebrow { text-transform: none; letter-spacing: 0; color: var(--teal); }
+.stat-card, .panel, .workspace-card, .finance-panel, .analytics-panel { border: 1px solid var(--line); border-radius: 14px; }
+.stat-card { cursor: pointer; transition: transform .15s, border-color .15s; }
+.stat-card:hover, .stat-card:focus-visible { transform: translateY(-3px); border-color: var(--gold); }
+button, .action-button { border-radius: 10px !important; font-weight: 600; cursor: pointer; }
+.action-button, form button { background: var(--gold) !important; color: #1b1300 !important; border: 0; }
+button:active { transform: scale(.97); }
+input, select, textarea { border-radius: 10px; border: 1px solid var(--line); padding: 11px; font: inherit; }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+.welcome { border-left: 5px solid var(--gold); }
+@media (max-width: 700px) {
+  .stats, .dashboard-grid { grid-template-columns: 1fr !important; }
+  input, select, textarea, .action-button { width: 100%; box-sizing: border-box; }
+}
