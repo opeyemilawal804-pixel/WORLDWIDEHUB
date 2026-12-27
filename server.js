@@ -25,6 +25,7 @@ const db = openDatabase();
 
 app.use(express.json({ limit: "1mb" }));
 
+require("./captcha")(app);
 const { requireAuth } = createAuth(app, db);
 
 app.use(express.static(path.join(__dirname, "public")));
