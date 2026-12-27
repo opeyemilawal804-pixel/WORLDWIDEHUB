@@ -1,0 +1,34 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Password recovery | WORLDWIDEHUB</title>
+<style>body{font-family:sans-serif;max-width:420px;margin:30px auto;padding:0 20px;line-height:1.5}input,button{width:100%;box-sizing:border-box;padding:12px;margin:6px 0;font-size:16px}#code{font-size:26px;font-weight:bold;text-align:center}</style></head><body>
+<p><a href="/login.html">Back to sign in</a> | <a href="/">Home</a></p>
+<h2>Forgot your password?</h2>
+<form id="reset"><input id="email" type="email" placeholder="Your email" required><input id="old" placeholder="Recovery code" required><input id="password" type="password" placeholder="New password" required><button>Change password</button></form>
+<h2>Get my recovery code</h2>
+<p>Sign in first, then press the button. Write the code on paper and do not share it. A new code cancels the old one.</p>
+<button id="get">Show my code</button>
+<p id="message" role="status"></p><p id="code"></p>
+<script>
+async function send(url, body) {
+    const response = await fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body || {}) });
+    const data = await response.json();
+    if (!response.ok) throw new Error(data.error);
+    return data;
+}
+function show(text, code) {
+    document.getElementById("message").textContent = text;
+    document.getElementById("code").textContent = code || "";
+}
+document.getElementById("get").onclick = async () => {
+    try { show("Write this code down now:", (await send("/api/recovery/code")).code); }
+    catch (error) { show(error.message); }
+};
+document.getElementById("reset").onsubmit = async event => {
+    event.preventDefault();
+    try {
+        const value = id => document.getElementById(id).value;
+        const data = await send("/api/recovery/reset", { email: value("email"), code: value("old"), password: value("password") });
+        event.target.reset();
+        show("Password changed. You can sign in now. Your NEW recovery code is:", data.code);
+    } catch (error) { show(error.message); }
+};
+</script></body></html>

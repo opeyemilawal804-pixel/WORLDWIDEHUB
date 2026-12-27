@@ -1,4 +1,4 @@
-﻿const crypto = require("node:crypto");
+const crypto = require("node:crypto");
 const { promisify } = require("node:util");
 
 const scrypt = promisify(crypto.scrypt);
@@ -559,6 +559,7 @@ function createAuth(app, db) {
         "DELETE FROM password_reset_tokens WHERE expires_at <= ?"
     ).run(Date.now());
 
+    require("./recovery")(app, db, { requireAuth, checkOrigin, hashToken, createPasswordHash, validPassword, isRateLimited });
     return { requireAuth };
 }
 
